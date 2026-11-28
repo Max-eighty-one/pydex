@@ -16,13 +16,4 @@ what you can do with pydex?
 
 (only works on python)
 # pokemon 
-# python 
-# pokedex
-# pydex
-# numpy
-# matplotlib 
-# pandas
-# prompt_toolkit
-# WordCompleter
-# Coloroma
-# live_search
+
