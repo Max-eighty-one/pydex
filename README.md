@@ -12,5 +12,11 @@ what you can do with pydex?
 
 
 (only works on python)
-# pokemon
+# pokemon 
+# python 
+# pokedex
+# pydex
+# numpy
+# matplotlib 
+# pandas
 
