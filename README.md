@@ -8,7 +8,10 @@ what you can do with pydex?
 
 - you can read the stats in the output or using our simple matplotlib by choosing whatever bar or barh ( the matplotlib don't include mega evolutions or froms we will work on it )
 
+- have a live search
+
 - free to use and edit and also post without needing to mentioned anyone 
+
 
 
 (only works on python)
@@ -19,4 +22,7 @@ what you can do with pydex?
 # numpy
 # matplotlib 
 # pandas
-
+# prompt_toolkit
+# WordCompleter
+# Coloroma
+# live_search
