@@ -12,4 +12,5 @@ what you can do with pydex?
 
 
 (only works on python)
+#pokemon #pyton #pydex #pokedex
 
